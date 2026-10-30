@@ -1,0 +1,32 @@
+chapter 1 
+  SECTION 1
+  command bash = read eval print loop REPL
+    rm = remove
+    mv = move
+    ls = list
+    echo = print
+    touch = create file
+    cd =  directory path
+    alias;
+    control L = clear scrren like cmd 'clear'
+    history = whay u working out
+
+
+SECTON 2   
+      ls -a = show all hidden file
+      cd - = return to current working path dir
+
+
+SECTION 3
+      cat = concat/ list / dict
+      grep = find pattern
+      echo > = over write na file
+      echo >> = write under the last file write
+      grep -A1  = about 
+      grep -B1 = before
+      grep -C1 = between
+      grep -i = case sensitive
+      gre -o = matches any character
+      
+      
+      
