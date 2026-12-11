@@ -1,0 +1,20 @@
+day 2 
+  Chapter 2 
+  section 00 Man pages 
+  1. help -m | less 
+  2. compgen -b > list all the build in to bash 
+
+
+chapter 2 
+  section 1 : Programs and commands
+    1. file  = cat the program 
+    2. $PATH = transfer? ENV built in bash
+    3. tr = means translate command 
+    4. $PWD - extends file path like normal pwd
+    5. $USER
+    6. whoami - HAHAHA same as $USER   
+    7. $SHELL - host brew 
+    8. $HOSTNAME - name of machine  
+
+  section 2: Basic Variables 
+    1. echo - return what you stored in variable name 
