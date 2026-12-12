@@ -1,0 +1,21 @@
+---continue
+  2. basic variable
+    1. unset = release, back to basic when done using it
+
+
+  SECTION 3: VIM CRASH COURSE 
+    VIM keyword: (I) insert, (DD) delete , (.) replace the line of words, (P) paste
+      saving command (ESC) : (w) write, (q) quit, (O) of insert below the insert line, (shift+O) above the insert line
+      (U) undo
+      faster write and quit : wq = keyboard shortcut
+
+      creating bash script
+        vim + filename ( go back into instruction in section 3 )
+        note: when writing script used double qoute: ""
+
+
+  SECTION 4: FILE PERMISSIONS
+    
+        
+      
+      
