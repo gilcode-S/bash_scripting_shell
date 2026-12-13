@@ -1,0 +1,21 @@
+...continue
+
+    CHAPTER 3 
+      section 0 - scripting
+      1. fun scripting 
+        create vim file, script
+        chmod +x file, script
+
+      2. template script 
+          (cp) copy the first created script and costumize
+
+      3. loop script syntzx
+          for var in list; do
+              echo var 
+          done
+      
+          
+          
+          
+
+  
