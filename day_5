@@ -1,0 +1,20 @@
+...continue
+
+  still at section 0
+    syntax checking
+      bash checker = bash -n
+      exit and return of -n = echo $?
+
+
+  chapter 3 
+    section 1 User input
+      1. the read -p (-p for prompt)
+      2. if syntax in bash 
+          if [[...]]; then -> same as  normal programming language it has condition then
+          and to the if statement it just (fi)
+          note: dont forget to used command help in bash!
+
+
+  section 2 FUNCTIONS 
+      1. just like normal function we can used external script like (./) #direct_path
+      2. thing function as mini program
