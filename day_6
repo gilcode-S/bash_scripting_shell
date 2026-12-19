@@ -1,0 +1,21 @@
+...continue
+  chapter 3 
+    section 2 
+      1. checker if fucntion is failed used $?.
+
+    section 3 conditionals 
+      1. [[ == ]] , [[ != ]] , can check other file,  and other thing
+      2. use help test to check file
+      3. until [[ ]] = until is the opposite of while thats it.
+
+    section 4 for loops 
+      1.  { . .  } string range
+      2. { 1 .. 5 } number range 
+      3. {1..$max}
+
+      // for (( i = 0; i < max; i++); do 
+      // end
+
+    
+    
+  
