@@ -1,0 +1,11 @@
+...continue
+    chapter 3 
+        section 5: input and output  
+          1. read -r = short for read / raw
+          2. use help read
+          3. can used while loop 
+              syntax: 
+                  while read -r line; do
+                      body of code
+                  done
+        
