@@ -1,0 +1,13 @@
+...continue
+  chapter 3
+    section 6 recap
+      1. $@ = array of args
+      2. $# = number args
+      3. >& = that files executed redirected to
+      4. stdout = standard output
+      5. strr = standard error 
+      6. exit = exit the error / code / can given name 
+      7. d* = name start with letter d OR the will of D haha
+      8. elif = else if 
+      9. else = if the expression condition npt meet
+      
